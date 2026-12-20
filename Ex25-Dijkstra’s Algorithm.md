@@ -17,8 +17,8 @@ End the program
 ```
 /*
 Program to find the Fastest Route to a Charging Station using Dijkstra’s Algorithm
-Developed by: Akash M
-RegisterNumber: 212224230013
+Developed by: Hari Nivedhan P
+RegisterNumber: 212224220031
 */
 import java.util.*;
 
